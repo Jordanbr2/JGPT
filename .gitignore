@@ -1,0 +1,9 @@
+/data/jgpt.*.db
+/target/
+/node_modules/
+/src/main/resources/static/app.js
+/src/main/resources/static/app.css
+/.vscode/
+/data/books/
+/data/shakespeare.txt
+.DS_Store

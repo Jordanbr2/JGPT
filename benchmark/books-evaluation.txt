@@ -1,0 +1,6 @@
+Train 7048721 validation 148399 test 222601
+Bigram book test perplexity 11.25574023565051
+Original transformer
+Letters 175672, top one 48805, top three 93205
+Selected transformer
+Letters 175672, top one 60987, top three 106954

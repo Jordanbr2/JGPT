@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "build": "esbuild frontend/main.jsx --bundle --jsx=automatic --external:/signal.svg --outfile=src/main/resources/static/app.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-is": "^19.3.1",
+    "recharts": "^3.11.3"
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 300" preserveAspectRatio="none">
+  <defs>
+    <filter id="ridge" x="-5%" y="-15%" width="110%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency=".022 .06" numOctaves="5" seed="28"/>
+      <feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f5ef" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f7f5ef"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#ridge)">
+    <path fill="#d4d5cc" d="M-20 108 95 135 194 116 323 161 425 138 488 159 620 120 683 148 774 126 876 169 974 151 1119 185 1266 108 1382 145 1517 107 1620 121V330H-20Z"/>
+    <path fill="#a6b2ac" d="M-20 124 149 167 233 157 394 181 562 151 629 162 821 201 1020 180 1140 207 1324 166 1472 131 1620 154V330H-20Z"/>
+    <path fill="#758c89" d="M-20 79 80 111 146 119 267 171 337 168 547 214 699 202 966 230 1101 192 1227 182 1329 160 1388 165 1548 98 1620 95V330H-20Z"/>
+    <path fill="#3f595a" d="M-20 147 118 182 182 174 339 213 428 206 594 244 818 261 1000 239 1210 216 1372 175 1468 169 1620 130V330H-20Z"/>
+    <path fill="#142f32" d="M-20 176 113 200 199 230 282 222 464 266 750 304 1067 273 1194 247 1295 249 1379 216 1498 203 1620 162V330H-20Z"/>
+  </g>
+  <path filter="url(#grain)" opacity=".34" style="mix-blend-mode:multiply" d="M0 0H1600V300H0Z"/>
+  <path fill="url(#mist)" d="M0 223H1600V300H0Z"/>
+</svg>

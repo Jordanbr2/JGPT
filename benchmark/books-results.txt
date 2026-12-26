@@ -1,0 +1,11 @@
+Train 7048721 validation 148399 test 222601
+Initial validation perplexity 10.125387951544383
+Chunk 90/356 validation perplexity 7.7262726388262015
+Chunk 180/356 validation perplexity 7.2077040130047045
+Chunk 270/356 validation perplexity 7.005459929232616
+Chunk 356/356 validation perplexity 6.90968292197527
+Books test, original 9.617190123890433 selected 6.968031165685323
+Shakespeare test 16.09149609482927
+Hello, how are you? gh, m hsede-'thed haystined Jweroyed fairing exprov yen found it his her the quois, ounlips of seel
+The sun was        s,f hil'I dar steeh, is fastien was nospet ind bet arpis; or knoid in burauttefping defetiol
+What is the capital of France? Froratirk to itwed, rell a looth you of wore may. 'At I the dlewthus cead es wall dowed bittly not 

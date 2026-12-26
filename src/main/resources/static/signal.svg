@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" preserveAspectRatio="none">
+ <defs>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.25" fill="#285ce9"/></pattern>
+  <linearGradient id="fade" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#222"/></linearGradient>
+  <mask id="soft"><rect width="1440" height="400" fill="url(#fade)"/></mask>
+ </defs>
+ <g mask="url(#soft)" fill="url(#dots)">
+  <path opacity=".24" d="M0 28C310 30 358 388 876 201S1240 14 1440 144V400H0Z"/>
+  <path opacity=".5" d="M0 184C240 12 393 202 763 230S1170 174 1440 38V400H0Z"/>
+  <path opacity=".7" d="M0 117C382 458 530 109 895 239S1240 302 1440 184V400H0Z"/>
+ </g>
+</svg>

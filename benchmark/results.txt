@@ -1,0 +1,16 @@
+Train 1003854, test 111540, alphabet 65
+Epoch 1 training loss: transformer 2.18368, bigram 2.63787
+Epoch 2 training loss: transformer 1.99803, bigram 2.48981
+Epoch 3 training loss: transformer 1.96754, bigram 2.47170
+Epoch 4 training loss: transformer 1.95401, bigram 2.46381
+Epoch 5 training loss: transformer 1.94582, bigram 2.45937
+Bigram test perplexity: 12.000813900145856
+Transformer test perplexity: 8.323159993108023
+ROMEO:
+SVS:N
+NS:NS:NZO:
+N:
+N:GETis cand mother Leave, fao will.
+Bouth conce's fior farsaince me knexor hof cly guenciors; it I will vaptel besirnorswy have my herets a.Urut?
+
+UCAF Levell Puria, bat wet noughher so, fice trees rest I my keap I joo 
